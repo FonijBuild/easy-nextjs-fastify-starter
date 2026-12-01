@@ -1,8 +1,10 @@
 {
 	"name": "easy-nextjs-fastify-starter",
-	"version": "1.0.0",
 	"description": "",
+	"version": "1.0.0",
+	"type": "module",
 	"private": true,
+	"packageManager": "pnpm@12.25.1",
 	"scripts": {
 		"dev": "pnpm --filter @repo/shared build && turbo run dev",
 		"build": "turbo run build",
@@ -18,10 +20,8 @@
 			"onFail": "download"
 		}
 	},
-	"packageManager": "pnpm@12.16.1",
-	"type": "module",
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.4",
-		"turbo": "^2.11.10"
+		"@biomejs/biome": "^2.6.9",
+		"turbo": "^2.11.13"
 	}
 }
